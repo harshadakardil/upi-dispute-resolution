@@ -24,6 +24,8 @@ AI never approves a refund or confirms fraud on its own.
 - 7 of 28 confirmed fraud cases were never flagged.
 - 10% of disputes were repeat complaints.
 
+The solution is designed as an agentic AI workflow in which four agents perform defined tasks under human approval. Generative AI is proposed for understanding complaints, summarising evidence and drafting customer responses. Agent prompts were tested manually in ChatGPT using simulated scenarios; no live agents were built.
+
 ## Folders
 | Folder | Contents |
 |---|---|
