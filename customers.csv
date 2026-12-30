@@ -1,0 +1,501 @@
+customer_id,city,bank,upi_app,account_age_months
+C0001,Nashik,HDFC,PhonePe,61
+C0002,Hyderabad,ICICI,Paytm,84
+C0003,Delhi,Axis,Paytm,27
+C0004,Nashik,Axis,Google Pay,85
+C0005,Hyderabad,HDFC,Google Pay,7
+C0006,Delhi,HDFC,Google Pay,60
+C0007,Nashik,Kotak,PhonePe,37
+C0008,Pune,HDFC,Google Pay,51
+C0009,Mumbai,HDFC,PhonePe,59
+C0010,Pune,HDFC,PhonePe,20
+C0011,Pune,PNB,Google Pay,5
+C0012,Nashik,ICICI,Google Pay,50
+C0013,Nashik,Axis,PhonePe,92
+C0014,Mumbai,SBI,Google Pay,28
+C0015,Bengaluru,ICICI,Paytm,54
+C0016,Delhi,Kotak,PhonePe,13
+C0017,Mumbai,Kotak,PhonePe,34
+C0018,Delhi,Axis,Google Pay,13
+C0019,Mumbai,PNB,PhonePe,11
+C0020,Bengaluru,HDFC,Google Pay,77
+C0021,Delhi,SBI,PhonePe,87
+C0022,Pune,SBI,Google Pay,89
+C0023,Bengaluru,HDFC,PhonePe,71
+C0024,Pune,Kotak,Google Pay,14
+C0025,Delhi,PNB,Google Pay,89
+C0026,Pune,SBI,Google Pay,2
+C0027,Nashik,Axis,PhonePe,26
+C0028,Bengaluru,SBI,BHIM,26
+C0029,Bengaluru,PNB,PhonePe,72
+C0030,Hyderabad,SBI,PhonePe,13
+C0031,Hyderabad,Axis,PhonePe,93
+C0032,Hyderabad,SBI,PhonePe,19
+C0033,Hyderabad,Kotak,PhonePe,83
+C0034,Nashik,PNB,Google Pay,56
+C0035,Delhi,Kotak,Google Pay,25
+C0036,Delhi,HDFC,PhonePe,41
+C0037,Delhi,PNB,PhonePe,12
+C0038,Hyderabad,HDFC,PhonePe,42
+C0039,Bengaluru,Kotak,Google Pay,67
+C0040,Nashik,Kotak,Google Pay,20
+C0041,Bengaluru,ICICI,BHIM,93
+C0042,Pune,Axis,Google Pay,64
+C0043,Nashik,PNB,Google Pay,36
+C0044,Mumbai,HDFC,Google Pay,28
+C0045,Nashik,SBI,Google Pay,75
+C0046,Hyderabad,ICICI,PhonePe,39
+C0047,Mumbai,HDFC,PhonePe,91
+C0048,Mumbai,PNB,PhonePe,45
+C0049,Bengaluru,PNB,Google Pay,68
+C0050,Mumbai,ICICI,PhonePe,87
+C0051,Mumbai,HDFC,PhonePe,92
+C0052,Hyderabad,Kotak,Google Pay,24
+C0053,Nashik,ICICI,PhonePe,42
+C0054,Bengaluru,SBI,PhonePe,69
+C0055,Delhi,Axis,PhonePe,40
+C0056,Nashik,Kotak,PhonePe,30
+C0057,Delhi,SBI,BHIM,60
+C0058,Hyderabad,Kotak,PhonePe,86
+C0059,Bengaluru,Axis,PhonePe,45
+C0060,Hyderabad,Kotak,PhonePe,38
+C0061,Pune,PNB,Google Pay,74
+C0062,Bengaluru,Kotak,PhonePe,49
+C0063,Bengaluru,ICICI,Google Pay,30
+C0064,Pune,ICICI,PhonePe,85
+C0065,Nashik,Kotak,PhonePe,59
+C0066,Mumbai,SBI,Google Pay,65
+C0067,Mumbai,HDFC,PhonePe,79
+C0068,Pune,Axis,Google Pay,10
+C0069,Nashik,PNB,PhonePe,82
+C0070,Delhi,Kotak,PhonePe,14
+C0071,Nashik,Kotak,Paytm,2
+C0072,Pune,HDFC,PhonePe,96
+C0073,Delhi,HDFC,BHIM,27
+C0074,Bengaluru,HDFC,Paytm,3
+C0075,Bengaluru,Kotak,Google Pay,68
+C0076,Mumbai,Axis,PhonePe,29
+C0077,Hyderabad,HDFC,Google Pay,41
+C0078,Delhi,Kotak,Google Pay,93
+C0079,Hyderabad,Axis,Google Pay,55
+C0080,Mumbai,PNB,PhonePe,2
+C0081,Hyderabad,Axis,BHIM,66
+C0082,Pune,SBI,Paytm,16
+C0083,Nashik,PNB,PhonePe,31
+C0084,Nashik,HDFC,PhonePe,21
+C0085,Pune,SBI,PhonePe,88
+C0086,Hyderabad,Kotak,Paytm,9
+C0087,Nashik,ICICI,Paytm,52
+C0088,Nashik,Axis,BHIM,46
+C0089,Delhi,SBI,Google Pay,53
+C0090,Hyderabad,Kotak,Google Pay,57
+C0091,Mumbai,ICICI,Google Pay,10
+C0092,Delhi,PNB,Google Pay,31
+C0093,Bengaluru,Axis,BHIM,55
+C0094,Mumbai,PNB,Google Pay,11
+C0095,Pune,Kotak,PhonePe,78
+C0096,Hyderabad,PNB,Google Pay,78
+C0097,Delhi,SBI,PhonePe,51
+C0098,Hyderabad,Kotak,Google Pay,78
+C0099,Hyderabad,Axis,Google Pay,42
+C0100,Nashik,ICICI,PhonePe,54
+C0101,Delhi,HDFC,Paytm,45
+C0102,Bengaluru,Axis,Google Pay,14
+C0103,Hyderabad,HDFC,PhonePe,17
+C0104,Hyderabad,HDFC,PhonePe,53
+C0105,Mumbai,PNB,PhonePe,8
+C0106,Mumbai,Kotak,PhonePe,61
+C0107,Hyderabad,Axis,PhonePe,31
+C0108,Bengaluru,Kotak,PhonePe,42
+C0109,Hyderabad,HDFC,BHIM,87
+C0110,Pune,Kotak,PhonePe,83
+C0111,Pune,HDFC,Paytm,46
+C0112,Mumbai,ICICI,Google Pay,38
+C0113,Bengaluru,SBI,Paytm,79
+C0114,Delhi,ICICI,PhonePe,50
+C0115,Bengaluru,ICICI,PhonePe,71
+C0116,Bengaluru,ICICI,Google Pay,11
+C0117,Hyderabad,ICICI,PhonePe,69
+C0118,Nashik,SBI,PhonePe,55
+C0119,Bengaluru,ICICI,Google Pay,21
+C0120,Hyderabad,PNB,Google Pay,74
+C0121,Bengaluru,ICICI,PhonePe,52
+C0122,Hyderabad,Axis,PhonePe,71
+C0123,Bengaluru,SBI,BHIM,80
+C0124,Hyderabad,ICICI,PhonePe,25
+C0125,Hyderabad,PNB,Google Pay,78
+C0126,Delhi,Axis,PhonePe,96
+C0127,Nashik,SBI,Paytm,50
+C0128,Mumbai,Kotak,PhonePe,70
+C0129,Hyderabad,Kotak,Google Pay,75
+C0130,Bengaluru,ICICI,PhonePe,41
+C0131,Bengaluru,SBI,Google Pay,78
+C0132,Pune,Kotak,Paytm,40
+C0133,Mumbai,HDFC,PhonePe,85
+C0134,Bengaluru,PNB,PhonePe,75
+C0135,Delhi,ICICI,Google Pay,52
+C0136,Mumbai,ICICI,Google Pay,17
+C0137,Bengaluru,Kotak,PhonePe,80
+C0138,Nashik,SBI,Google Pay,62
+C0139,Nashik,SBI,Google Pay,55
+C0140,Pune,Kotak,Paytm,70
+C0141,Mumbai,PNB,PhonePe,96
+C0142,Delhi,PNB,Google Pay,50
+C0143,Mumbai,SBI,Google Pay,38
+C0144,Pune,SBI,Google Pay,84
+C0145,Bengaluru,ICICI,PhonePe,63
+C0146,Nashik,Kotak,Google Pay,45
+C0147,Mumbai,PNB,Google Pay,18
+C0148,Hyderabad,Kotak,PhonePe,45
+C0149,Hyderabad,ICICI,PhonePe,90
+C0150,Mumbai,PNB,BHIM,28
+C0151,Nashik,HDFC,Google Pay,93
+C0152,Nashik,SBI,PhonePe,89
+C0153,Bengaluru,ICICI,Google Pay,82
+C0154,Nashik,SBI,PhonePe,31
+C0155,Hyderabad,Kotak,Google Pay,77
+C0156,Nashik,PNB,Paytm,67
+C0157,Nashik,SBI,PhonePe,87
+C0158,Hyderabad,SBI,PhonePe,40
+C0159,Pune,HDFC,PhonePe,60
+C0160,Mumbai,HDFC,PhonePe,90
+C0161,Hyderabad,Axis,PhonePe,88
+C0162,Pune,Axis,PhonePe,92
+C0163,Delhi,PNB,PhonePe,10
+C0164,Nashik,ICICI,PhonePe,3
+C0165,Pune,PNB,Google Pay,10
+C0166,Hyderabad,Kotak,PhonePe,96
+C0167,Mumbai,PNB,Google Pay,40
+C0168,Pune,HDFC,BHIM,59
+C0169,Bengaluru,ICICI,PhonePe,41
+C0170,Nashik,PNB,Google Pay,8
+C0171,Nashik,Kotak,Google Pay,88
+C0172,Hyderabad,HDFC,PhonePe,48
+C0173,Hyderabad,PNB,PhonePe,30
+C0174,Hyderabad,Kotak,Paytm,5
+C0175,Mumbai,SBI,Google Pay,12
+C0176,Bengaluru,SBI,Paytm,53
+C0177,Nashik,HDFC,PhonePe,74
+C0178,Bengaluru,ICICI,Google Pay,18
+C0179,Pune,SBI,Paytm,51
+C0180,Pune,SBI,Paytm,36
+C0181,Delhi,SBI,PhonePe,63
+C0182,Mumbai,HDFC,Google Pay,30
+C0183,Nashik,ICICI,PhonePe,85
+C0184,Nashik,HDFC,Google Pay,58
+C0185,Hyderabad,ICICI,PhonePe,17
+C0186,Bengaluru,Kotak,PhonePe,79
+C0187,Delhi,HDFC,Paytm,62
+C0188,Hyderabad,ICICI,Google Pay,90
+C0189,Bengaluru,Kotak,Google Pay,89
+C0190,Pune,SBI,BHIM,32
+C0191,Bengaluru,PNB,PhonePe,67
+C0192,Delhi,PNB,PhonePe,55
+C0193,Mumbai,HDFC,PhonePe,42
+C0194,Mumbai,PNB,PhonePe,1
+C0195,Delhi,HDFC,PhonePe,79
+C0196,Bengaluru,PNB,Google Pay,36
+C0197,Delhi,Axis,BHIM,7
+C0198,Mumbai,HDFC,Google Pay,93
+C0199,Nashik,SBI,Google Pay,39
+C0200,Mumbai,ICICI,PhonePe,12
+C0201,Bengaluru,Kotak,Google Pay,42
+C0202,Nashik,HDFC,Google Pay,84
+C0203,Mumbai,Axis,Google Pay,72
+C0204,Hyderabad,SBI,Paytm,63
+C0205,Delhi,ICICI,Google Pay,29
+C0206,Bengaluru,SBI,PhonePe,29
+C0207,Mumbai,PNB,Google Pay,26
+C0208,Hyderabad,Axis,Google Pay,75
+C0209,Bengaluru,PNB,PhonePe,78
+C0210,Nashik,SBI,Google Pay,28
+C0211,Delhi,HDFC,Paytm,29
+C0212,Bengaluru,HDFC,PhonePe,86
+C0213,Mumbai,Axis,Google Pay,94
+C0214,Hyderabad,PNB,Google Pay,8
+C0215,Pune,Axis,PhonePe,25
+C0216,Delhi,ICICI,PhonePe,12
+C0217,Nashik,PNB,PhonePe,35
+C0218,Bengaluru,HDFC,Google Pay,73
+C0219,Nashik,SBI,Google Pay,57
+C0220,Hyderabad,Kotak,Google Pay,44
+C0221,Hyderabad,PNB,PhonePe,20
+C0222,Delhi,HDFC,Paytm,15
+C0223,Delhi,HDFC,BHIM,73
+C0224,Nashik,Axis,PhonePe,50
+C0225,Nashik,Kotak,PhonePe,2
+C0226,Mumbai,HDFC,PhonePe,29
+C0227,Bengaluru,Kotak,Paytm,66
+C0228,Nashik,Axis,Paytm,53
+C0229,Pune,Kotak,PhonePe,70
+C0230,Mumbai,Axis,PhonePe,72
+C0231,Hyderabad,ICICI,PhonePe,11
+C0232,Delhi,Axis,Google Pay,83
+C0233,Delhi,PNB,BHIM,58
+C0234,Delhi,ICICI,PhonePe,6
+C0235,Hyderabad,PNB,PhonePe,92
+C0236,Mumbai,Kotak,Google Pay,57
+C0237,Nashik,HDFC,Google Pay,23
+C0238,Bengaluru,PNB,Google Pay,95
+C0239,Nashik,ICICI,PhonePe,4
+C0240,Delhi,HDFC,PhonePe,45
+C0241,Nashik,HDFC,PhonePe,4
+C0242,Mumbai,SBI,BHIM,74
+C0243,Nashik,ICICI,Google Pay,75
+C0244,Hyderabad,SBI,PhonePe,10
+C0245,Bengaluru,Axis,Paytm,29
+C0246,Delhi,PNB,PhonePe,84
+C0247,Nashik,PNB,Google Pay,26
+C0248,Hyderabad,PNB,PhonePe,56
+C0249,Mumbai,HDFC,Paytm,53
+C0250,Delhi,HDFC,PhonePe,86
+C0251,Pune,Kotak,Google Pay,72
+C0252,Pune,PNB,Google Pay,76
+C0253,Pune,Kotak,Google Pay,9
+C0254,Pune,HDFC,PhonePe,84
+C0255,Nashik,Kotak,PhonePe,44
+C0256,Bengaluru,Axis,PhonePe,6
+C0257,Mumbai,ICICI,PhonePe,10
+C0258,Pune,ICICI,PhonePe,69
+C0259,Bengaluru,Axis,PhonePe,86
+C0260,Bengaluru,PNB,Google Pay,19
+C0261,Pune,Kotak,PhonePe,29
+C0262,Nashik,SBI,Google Pay,26
+C0263,Nashik,Kotak,PhonePe,86
+C0264,Hyderabad,HDFC,PhonePe,32
+C0265,Nashik,ICICI,PhonePe,63
+C0266,Bengaluru,Axis,Google Pay,57
+C0267,Mumbai,PNB,PhonePe,40
+C0268,Pune,SBI,PhonePe,61
+C0269,Mumbai,Axis,Google Pay,20
+C0270,Nashik,HDFC,PhonePe,90
+C0271,Pune,PNB,Paytm,88
+C0272,Bengaluru,ICICI,Paytm,2
+C0273,Pune,PNB,PhonePe,47
+C0274,Nashik,PNB,Google Pay,19
+C0275,Mumbai,SBI,PhonePe,44
+C0276,Hyderabad,Kotak,PhonePe,35
+C0277,Nashik,Kotak,PhonePe,84
+C0278,Hyderabad,Kotak,Google Pay,79
+C0279,Nashik,PNB,BHIM,28
+C0280,Nashik,Kotak,PhonePe,53
+C0281,Delhi,PNB,Google Pay,38
+C0282,Delhi,Kotak,Google Pay,50
+C0283,Hyderabad,HDFC,PhonePe,87
+C0284,Hyderabad,PNB,BHIM,73
+C0285,Delhi,Kotak,Google Pay,6
+C0286,Bengaluru,Kotak,PhonePe,63
+C0287,Nashik,PNB,Paytm,75
+C0288,Nashik,Kotak,PhonePe,28
+C0289,Bengaluru,ICICI,PhonePe,72
+C0290,Bengaluru,HDFC,PhonePe,9
+C0291,Delhi,HDFC,BHIM,9
+C0292,Nashik,HDFC,PhonePe,45
+C0293,Mumbai,SBI,Paytm,40
+C0294,Mumbai,Kotak,Google Pay,85
+C0295,Pune,Kotak,PhonePe,80
+C0296,Bengaluru,SBI,Google Pay,58
+C0297,Mumbai,ICICI,Google Pay,53
+C0298,Hyderabad,PNB,Google Pay,6
+C0299,Hyderabad,PNB,Google Pay,19
+C0300,Nashik,Axis,Google Pay,43
+C0301,Delhi,PNB,BHIM,41
+C0302,Pune,HDFC,PhonePe,37
+C0303,Delhi,PNB,Paytm,49
+C0304,Delhi,PNB,PhonePe,56
+C0305,Delhi,Axis,Google Pay,38
+C0306,Delhi,SBI,Paytm,57
+C0307,Pune,HDFC,BHIM,11
+C0308,Delhi,Axis,PhonePe,92
+C0309,Mumbai,HDFC,Google Pay,50
+C0310,Hyderabad,SBI,BHIM,33
+C0311,Nashik,HDFC,BHIM,43
+C0312,Nashik,PNB,PhonePe,40
+C0313,Pune,ICICI,BHIM,28
+C0314,Pune,Axis,PhonePe,59
+C0315,Hyderabad,ICICI,PhonePe,86
+C0316,Bengaluru,Kotak,Google Pay,86
+C0317,Delhi,SBI,Google Pay,17
+C0318,Pune,HDFC,PhonePe,68
+C0319,Pune,Axis,PhonePe,73
+C0320,Mumbai,Kotak,PhonePe,46
+C0321,Bengaluru,ICICI,PhonePe,67
+C0322,Pune,Kotak,PhonePe,79
+C0323,Pune,Kotak,Google Pay,11
+C0324,Nashik,Axis,Google Pay,47
+C0325,Delhi,Kotak,Google Pay,4
+C0326,Nashik,PNB,Paytm,93
+C0327,Hyderabad,HDFC,PhonePe,51
+C0328,Mumbai,ICICI,PhonePe,28
+C0329,Delhi,HDFC,PhonePe,7
+C0330,Hyderabad,ICICI,PhonePe,13
+C0331,Nashik,SBI,Google Pay,28
+C0332,Bengaluru,Kotak,PhonePe,80
+C0333,Pune,HDFC,PhonePe,95
+C0334,Hyderabad,PNB,Google Pay,29
+C0335,Bengaluru,Kotak,PhonePe,33
+C0336,Hyderabad,ICICI,PhonePe,82
+C0337,Bengaluru,ICICI,Google Pay,10
+C0338,Pune,Kotak,Google Pay,59
+C0339,Mumbai,ICICI,PhonePe,58
+C0340,Nashik,HDFC,Google Pay,49
+C0341,Delhi,SBI,PhonePe,81
+C0342,Bengaluru,Axis,PhonePe,9
+C0343,Pune,Axis,Google Pay,28
+C0344,Hyderabad,Kotak,PhonePe,76
+C0345,Bengaluru,SBI,PhonePe,30
+C0346,Hyderabad,SBI,Google Pay,7
+C0347,Mumbai,Kotak,Google Pay,44
+C0348,Pune,Kotak,PhonePe,93
+C0349,Delhi,Kotak,Google Pay,76
+C0350,Mumbai,SBI,PhonePe,85
+C0351,Delhi,Axis,BHIM,28
+C0352,Bengaluru,PNB,PhonePe,30
+C0353,Mumbai,Kotak,PhonePe,15
+C0354,Delhi,ICICI,PhonePe,13
+C0355,Delhi,ICICI,BHIM,27
+C0356,Delhi,ICICI,PhonePe,86
+C0357,Nashik,SBI,Google Pay,65
+C0358,Delhi,Kotak,BHIM,47
+C0359,Nashik,Axis,BHIM,46
+C0360,Mumbai,Axis,PhonePe,12
+C0361,Nashik,PNB,Google Pay,48
+C0362,Nashik,Kotak,Google Pay,48
+C0363,Delhi,PNB,Google Pay,74
+C0364,Delhi,SBI,PhonePe,24
+C0365,Delhi,PNB,PhonePe,83
+C0366,Nashik,Axis,PhonePe,40
+C0367,Nashik,ICICI,PhonePe,6
+C0368,Hyderabad,Axis,Google Pay,62
+C0369,Delhi,SBI,PhonePe,59
+C0370,Nashik,PNB,PhonePe,88
+C0371,Pune,Axis,PhonePe,54
+C0372,Mumbai,SBI,PhonePe,77
+C0373,Pune,PNB,PhonePe,24
+C0374,Mumbai,ICICI,BHIM,16
+C0375,Bengaluru,SBI,PhonePe,62
+C0376,Mumbai,Axis,PhonePe,46
+C0377,Pune,SBI,Google Pay,77
+C0378,Pune,Axis,PhonePe,48
+C0379,Delhi,Kotak,PhonePe,77
+C0380,Pune,SBI,BHIM,95
+C0381,Nashik,Kotak,Paytm,93
+C0382,Pune,Axis,Google Pay,9
+C0383,Nashik,HDFC,PhonePe,94
+C0384,Hyderabad,HDFC,PhonePe,50
+C0385,Pune,SBI,PhonePe,36
+C0386,Mumbai,HDFC,PhonePe,88
+C0387,Pune,HDFC,PhonePe,17
+C0388,Hyderabad,PNB,PhonePe,39
+C0389,Mumbai,Axis,Google Pay,80
+C0390,Mumbai,HDFC,PhonePe,26
+C0391,Mumbai,Kotak,PhonePe,90
+C0392,Delhi,ICICI,Paytm,54
+C0393,Mumbai,PNB,PhonePe,50
+C0394,Mumbai,Kotak,PhonePe,31
+C0395,Bengaluru,PNB,PhonePe,13
+C0396,Pune,Kotak,Google Pay,89
+C0397,Hyderabad,SBI,Google Pay,1
+C0398,Nashik,Axis,Google Pay,9
+C0399,Nashik,ICICI,Google Pay,8
+C0400,Hyderabad,Kotak,PhonePe,20
+C0401,Hyderabad,SBI,PhonePe,71
+C0402,Delhi,ICICI,Google Pay,9
+C0403,Bengaluru,Kotak,BHIM,15
+C0404,Hyderabad,Axis,Paytm,69
+C0405,Pune,SBI,Google Pay,4
+C0406,Hyderabad,Kotak,Google Pay,29
+C0407,Pune,ICICI,PhonePe,80
+C0408,Pune,Kotak,Paytm,87
+C0409,Delhi,Axis,PhonePe,48
+C0410,Hyderabad,Axis,PhonePe,86
+C0411,Bengaluru,ICICI,Google Pay,86
+C0412,Mumbai,ICICI,Paytm,90
+C0413,Pune,SBI,Google Pay,24
+C0414,Delhi,Axis,Google Pay,25
+C0415,Bengaluru,HDFC,PhonePe,64
+C0416,Nashik,ICICI,PhonePe,1
+C0417,Nashik,HDFC,Paytm,26
+C0418,Nashik,Kotak,BHIM,38
+C0419,Mumbai,PNB,PhonePe,86
+C0420,Mumbai,ICICI,Paytm,93
+C0421,Hyderabad,ICICI,PhonePe,33
+C0422,Bengaluru,ICICI,PhonePe,74
+C0423,Nashik,SBI,Google Pay,53
+C0424,Pune,Kotak,PhonePe,6
+C0425,Mumbai,PNB,PhonePe,39
+C0426,Mumbai,Axis,PhonePe,68
+C0427,Pune,SBI,Google Pay,68
+C0428,Hyderabad,ICICI,Google Pay,89
+C0429,Mumbai,SBI,Paytm,61
+C0430,Delhi,Kotak,Paytm,93
+C0431,Pune,Kotak,PhonePe,44
+C0432,Pune,ICICI,PhonePe,69
+C0433,Hyderabad,ICICI,BHIM,60
+C0434,Nashik,PNB,Google Pay,83
+C0435,Bengaluru,SBI,PhonePe,90
+C0436,Delhi,Kotak,PhonePe,81
+C0437,Pune,PNB,BHIM,92
+C0438,Mumbai,ICICI,Google Pay,35
+C0439,Delhi,Kotak,PhonePe,96
+C0440,Delhi,Kotak,Google Pay,10
+C0441,Delhi,PNB,Google Pay,36
+C0442,Nashik,SBI,PhonePe,70
+C0443,Bengaluru,Kotak,BHIM,60
+C0444,Pune,ICICI,BHIM,14
+C0445,Hyderabad,PNB,PhonePe,66
+C0446,Hyderabad,PNB,PhonePe,37
+C0447,Bengaluru,HDFC,PhonePe,77
+C0448,Hyderabad,Axis,Paytm,96
+C0449,Pune,ICICI,Google Pay,20
+C0450,Hyderabad,Axis,Google Pay,54
+C0451,Delhi,Kotak,Google Pay,3
+C0452,Mumbai,Axis,PhonePe,51
+C0453,Bengaluru,Kotak,Paytm,81
+C0454,Hyderabad,Kotak,PhonePe,91
+C0455,Mumbai,HDFC,Google Pay,77
+C0456,Hyderabad,Axis,PhonePe,28
+C0457,Nashik,ICICI,Google Pay,37
+C0458,Delhi,ICICI,BHIM,96
+C0459,Delhi,SBI,Google Pay,76
+C0460,Delhi,HDFC,PhonePe,88
+C0461,Bengaluru,ICICI,PhonePe,24
+C0462,Pune,HDFC,Google Pay,35
+C0463,Mumbai,Axis,PhonePe,80
+C0464,Delhi,HDFC,PhonePe,32
+C0465,Pune,HDFC,PhonePe,73
+C0466,Nashik,ICICI,Google Pay,13
+C0467,Bengaluru,Axis,PhonePe,7
+C0468,Nashik,PNB,Google Pay,88
+C0469,Mumbai,Axis,PhonePe,30
+C0470,Mumbai,ICICI,Google Pay,18
+C0471,Bengaluru,HDFC,PhonePe,25
+C0472,Mumbai,ICICI,Paytm,1
+C0473,Bengaluru,PNB,BHIM,73
+C0474,Hyderabad,ICICI,Google Pay,86
+C0475,Hyderabad,HDFC,Google Pay,2
+C0476,Pune,Axis,Paytm,58
+C0477,Mumbai,Kotak,PhonePe,36
+C0478,Hyderabad,PNB,Paytm,65
+C0479,Hyderabad,HDFC,PhonePe,68
+C0480,Nashik,PNB,Google Pay,71
+C0481,Nashik,PNB,PhonePe,5
+C0482,Bengaluru,ICICI,Google Pay,5
+C0483,Mumbai,ICICI,BHIM,91
+C0484,Pune,HDFC,PhonePe,9
+C0485,Nashik,HDFC,Paytm,49
+C0486,Bengaluru,PNB,Google Pay,48
+C0487,Nashik,HDFC,PhonePe,37
+C0488,Hyderabad,ICICI,PhonePe,5
+C0489,Hyderabad,PNB,PhonePe,17
+C0490,Mumbai,Kotak,PhonePe,49
+C0491,Hyderabad,SBI,Google Pay,11
+C0492,Bengaluru,SBI,PhonePe,71
+C0493,Nashik,HDFC,Google Pay,83
+C0494,Mumbai,PNB,BHIM,64
+C0495,Pune,HDFC,BHIM,80
+C0496,Hyderabad,HDFC,Paytm,60
+C0497,Delhi,Axis,Paytm,67
+C0498,Delhi,ICICI,PhonePe,5
+C0499,Hyderabad,SBI,BHIM,53
+C0500,Bengaluru,HDFC,PhonePe,23
